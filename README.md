@@ -66,6 +66,7 @@ Overall, the findings suggest that model robustness depends on the type of data 
 ## Repository Contents
 
 - [Research Notebook](biomedical_ml_robustness.ipynb) — Experimental code, model evaluation, analysis, and results.
+- [Open Notebook in Google Colab](https://colab.research.google.com/drive/1QD97lpjktDR_XPZTCdtkWASsNb9t3v8t?usp=sharing) — View and run the notebook in Google Colab.
 - [Research Paper](research_paper.pdf) — Complete research paper documenting the study.
 
 ## Reproducibility
